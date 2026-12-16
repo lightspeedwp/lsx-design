@@ -20,11 +20,11 @@
     "url": "https://github.com/lightspeedwp/lsx-design/issues"
   },
   "engines": {
-    "node": ">=20.10.0",
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0",
     "npm": ">=10.2.3"
   },
   "devDependencies": {
-    "@wordpress/stylelint-config": "^27.2.0",
+    "@wordpress/stylelint-config": "^28.0.1",
     "ajv": "^8.20.0",
     "ajv-draft-04": "^1.0.0",
     "chalk": "^6.0.1",
