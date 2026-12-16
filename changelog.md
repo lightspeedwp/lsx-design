@@ -6,7 +6,7 @@
 - Upgraded `@wordpress/stylelint-config` to 28.0.1, resolving the peer-dependency conflict with stylelint 18 that broke `npm ci`.
 - Updated PHP lint workflow to PHP 8.4 and pinned third-party GitHub Actions to commit SHAs.
 - Removed the disabled Broken Link Check workflow (its actions are archived) and the unused CircleCI configuration.
-- Updated `.nvmrc` to Node 26.
+- Updated Node tooling to Node 26 (`.nvmrc`) and aligned `engines.node` with the stylelint 18 requirement.
 
 #### Security
 - Updated `composer/installers` to 2.4.0, fixing GHSA-cq4x-wmwc-7frq (path traversal via package-controlled install name).
