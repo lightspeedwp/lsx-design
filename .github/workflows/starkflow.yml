@@ -27,7 +27,8 @@ jobs:
 
       - name: Audit
         id: stark
-        uses: stark-contrast/accessibility-check-action@beta
+        # Pinned to the current commit of the beta branch to prevent a mutable ref from changing under us.
+        uses: stark-contrast/accessibility-check-action@3bd76dafc47938d2e582b68e4efe5019b1c140ac # beta
         with:
             # [Optional; only required when used with Stark Projects]
             # The token used by the action to send an audit report back to Stark.
